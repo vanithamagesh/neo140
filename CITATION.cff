@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "NEO-140: code, trained models and predictions for probabilistic sizing of near-Earth asteroids"
+type: software
+version: "1.2"
+license: MIT
+authors:
+  - family-names: "Vanitha"
+    given-names: "V."
+    orcid: "https://orcid.org/0000-0003-1010-3241"
+    affiliation: "Sri Ramachandra Faculty of Engineering and Technology, SRIHER, Chennai, India"
+  - family-names: "Aditya"
+    given-names: "M."
+    affiliation: "Indian Institute of Technology Kanpur, India"

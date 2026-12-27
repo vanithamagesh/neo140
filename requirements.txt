@@ -1,0 +1,9 @@
+torch==2.15.0
+numpy==2.5.3
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+pyarrow==26.0.1
+requests==2.34.2
+astropy==8.0.3

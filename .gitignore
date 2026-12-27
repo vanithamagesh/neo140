@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+dataset*.pt
+ssoBFT*.parquet
+ssoft/
+neowise_pds/
+runs6/
+work/
+output/
